@@ -23,6 +23,16 @@ NODE_USE_ENV_PROXY=1 npx tsx scripts/check-daily-live.ts dish-soap   # 指定品
 - 單位價：每 100 抽／100 張／100 ml／100 g／每顆／每支；只在同品項、同單位、同層數／包裝內排名；不能確認入數就不排名。
 - 品項與關鍵字設定：`lib/daily-catalog.ts`。
 
+## 靜態網站（GitHub Pages）
+
+`npm run build:static` 會把同一個 `app/page.tsx` 建成純前端網站（`dist-static/`），瀏覽器直接讀兩個公開比價 API（都允許跨網域）。推到 `main` 時，`.github/workflows/pages.yml` 會自動測試、建置並發布到 GitHub Pages：
+https://oflethe.github.io/juanjuan-price-scout/
+
+- 第一次需在 repo **Settings → Pages → Source** 選 **GitHub Actions**。私人 repo 需付費 GitHub 方案才能用 Pages；免費方案要把 repo 設為 Public。
+- 靜態版沒有伺服器，「商家直接查詢」（`/api/search`）和同源後備（`/api/index-search`）不可用，頁面會顯示「未取得」；每日好價、關鍵字搜尋、比價紀錄都可用。
+- 比價紀錄存在各自瀏覽器的 localStorage，和 ChatGPT Sites 私站的紀錄不互通。
+- 本機預覽：`npm run build:static && npm run preview:static`，開 http://127.0.0.1:4174/juanjuan-price-scout/
+
 ## 部署
 
 本專案仍是 Vinext + Vite + Cloudflare Worker（未新增 D1／R2、排程或付費服務）。V3 尚未部署；更新現有私站前請先確認部署位置與權限。
