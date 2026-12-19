@@ -1,6 +1,6 @@
 # 卷卷比價｜購物搜尋站（V3：每日日用品好價）
 
-> 交接與續作紀錄請見 [`docs/AI_HANDOFF.md`](docs/AI_HANDOFF.md)。
+> 交接與續作紀錄請見 [`docs/AI_HANDOFF.md`](docs/AI_HANDOFF.md)。AI 代理的規則與發布流程見 [`AGENTS.md`](AGENTS.md)，部署結果見 [`docs/DEPLOY_LOG.md`](docs/DEPLOY_LOG.md)。
 
 ## 快速開始（可攜版）
 
