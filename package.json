@@ -13,7 +13,7 @@
     "lint": "eslint . --ignore-pattern dist --ignore-pattern .next",
     "db:generate": "drizzle-kit generate",
     "typecheck": "tsc --noEmit -p .",
-    "test": "tsx tests/index-providers.test.ts && tsx tests/unit-spec.test.ts && tsx tests/deals.test.ts",
+    "test": "tsx tests/index-providers.test.ts && tsx tests/unit-spec.test.ts && tsx tests/deals.test.ts && tsx tests/cheapest.test.ts",
     "build:static": "vite build --config vite.static.config.ts",
     "preview:static": "vite preview --config vite.static.config.ts --port 4174"
   },
@@ -21,6 +21,8 @@
     "@base-ui/react": "^1.7.0",
     "@hookform/resolvers": "^5.7.1",
     "@shadcn/react": "^0.3.0",
+    "@zxing/browser": "^0.1.5",
+    "@zxing/library": "^0.21.3",
     "class-variance-authority": "0.7.1",
     "clsx": "2.1.1",
     "cmdk": "^1.1.1",

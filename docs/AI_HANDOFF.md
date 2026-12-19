@@ -90,6 +90,14 @@
 - 未部署、未更新現有 ChatGPT Sites 私站（依指示）。
 - iPhone 13 首屏可看到搜尋、好價標題與分類；第一張價格卡約需往下捲一點。iPad／桌機首屏可見價格。
 
+## V3.1（2026-12-20）：哪個站最便宜、拍條碼、以圖搜圖
+
+- `lib/cheapest.ts` + `app/cheapest-view.tsx`：搜尋結果最上方，每個商家一張大卡（圖、商家、價格、單位價、是否需券），整張卡連到商品頁。只用近 7 天且與關鍵字相關的報價；可切「看單位價」（查詢屬於日用品品項時），可勾「不看需券／會員價」。資料源不提供優惠券資訊，「需券」只依品名或促銷文字判斷。
+- `lib/barcode.ts` + `app/search-tools.tsx`：「拍條碼找」開相機拍照，用瀏覽器 BarcodeDetector 或 ZXing（`@zxing/browser`，按下才載入）解碼，驗證 EAN/UPC 檢查碼，再查 Open Food Facts／Open Beauty Facts／Open Products Facts（免費、CORS 開放）取得品名後自動搜尋。
+  - **限制（2026-12-20 實測）**：這些資料庫的台灣商品很少（Beauty 約 20 筆、Products 約 4 筆），查不到時會提供「用 Google 查這個條碼」。實測 4710114871279 → 「Kleenex Teddy soft」，但比價資料源只有 3 筆舊報價。
+- 「以圖搜圖」：連到 Google 智慧鏡頭（免費），找到品名後回來搜尋。站內圖片辨識需付費視覺 API，未經使用者同意不啟用。
+- 熱門連鎖比價 `/api/product/{id}` 有 `last_90_days`（min/max/avg），可用於「90 天低價」標示，尚未串接。
+
 ## 後續建議（依優先序）
 
 1. 熱門連鎖比價 `/deals.md`、`/api/product/{id}`（90 天最低／平均）：若條款允許，可作為「資料源標示降價」證據，並明確標示是資料源的說法。
