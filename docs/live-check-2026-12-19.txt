@@ -1,0 +1,296 @@
+執行時間 2026/12/19 下午11:22:28 (Asia/Taipei)
+
+■ 抽取式衛生紙（查詢：抽取式衛生紙）
+  來源：penguin=ok/20筆（相關），ecpro=ok/7筆（相關）
+  相關商品去重後 26 筆；24h：已確認 0、條件式 0、參考 17、待確認 9；48h 內 18、7 天內 20
+  可換算單位價 22/26；商家：easygoo.com.tw、PChome 24h、cleaner.tw、momo 購物網、家樂福
+  資料源更新時間範圍：2026-07-24T11:57:02.853Z ～ 2026-12-19T15:15:34.403Z
+   - [pending] easygoo.com.tw NT$39 NT$ 2.32 / 100張 | 招財貓掛式衛生紙1680張｜ 五層加厚 抽取式衛生紙 掛式抽取紙 原生木漿 家用衛生紙 車用衛生紙 辦公室衛生紙【輕鬆購
+   - [reference] PChome 24h NT$529 NT$ 8.82 / 100抽 | Livi 優活 抽取式衛生紙(100抽10包6袋/箱)
+   - [pending] PChome 24h NT$549 NT$ 19.06 / 100抽 | 【 Signature 】三層抽取式衛生紙 120抽x24包
+   - [pending] cleaner.tw NT$560 NT$ 9.33 / 100抽 | 舒適抽取式衛生紙100抽/60包入(箱購)
+   - [pending] momo 購物網 NT$589 (原價1000) NT$ 20.45 / 100抽 | 【Kirkland Signature 科克蘭】三層抽取式衛生紙(120抽x24包)
+   - [pending] PChome 24h NT$619 NT$ 6.88 / 100抽 | 純萃柔感抽取式衛生紙(150抽x12包x5袋/箱) 【PChome24h獨家販售】
+   - [pending] PChome 24h NT$648 NT$ 10.13 / 100抽 | 環保抽取式衛生紙(100抽x8包x8串/箱)
+   - [reference] 家樂福 NT$95 NT$ 95 / 100片 | 春風抽取式衛生紙優質經濟包-100PC
+   - [reference] 家樂福 NT$99 NT$ 8.25 / 100抽 | UNIDESIGN環保抽取式衛生紙100抽*12包
+   - [reference] PChome 24h NT$149 NT$ 12.42 / 100抽 | 倍潔雅 好韌真三層抽取式衛生紙(100抽12包/袋)
+   - [reference] 家樂福 NT$154 NT$ 12.83 / 100抽 | 春風頂級厚手三層抽取式衛生紙FSC120抽x10
+   - [reference] PChome 24h NT$165 NT$ 12.5 / 100抽 | SILLACE 春風 柔韌細緻抽取式衛生紙(110抽x12包/串)
+   - [pending] PChome 24h NT$165 NT$ 12.5 / 100抽 | SILLACE 春風 山茶花柔韌感抽取式衛生紙(110抽x12包/串)
+   - [reference] PChome 24h NT$169 NT$ 7.04 / 100抽 | 倍潔雅 純萃柔感抽取式衛生紙(200抽x12包)_PChome24h獨家販售
+   - [reference] 家樂福 NT$179 NT$ 7.46 / 100抽 | UNIDESIGN抽取式衛生紙輕巧包120抽*20包
+   - [reference] 家樂福 NT$219 — | 倍潔雅抽取式衛生紙
+   - [reference] 家樂福 NT$219 NT$ 9.13 / 100片 | 唯潔雅抽取式衛生紙100PCx24
+   - [reference] 家樂福 NT$219 — | 五月花厚棒抽取式衛生紙FSC 90*10
+   - [pending] PChome 24h NT$249 NT$ 10.38 / 100抽 | 得意 優質抽取式衛生紙(100抽x24包/串)
+   - [reference] 家樂福 NT$250 NT$ 10.42 / 100片 | 得意優質抽取式衛生紙100PCx24
+   - [reference] 家樂福 NT$297 — | 倍潔雅好韌真Pro3層抽取式衛生紙PEFC100X24
+   - [reference] 家樂福 NT$299 NT$ 271.82 / 100片 | 春風柔膚感抽取式衛生紙-110PC
+   - [reference] PChome 24h NT$669 NT$ 24.78 / 100抽 | 五月花 厚棒抽取式衛生紙(90抽x10包x3串)
+   - [pending] PChome 24h NT$679 — | 五月花 舒敏厚棒抽取式衛生紙(86+4抽x10包x3串) ⟶ 組合或加購內容，請手動確認
+   - [reference] 家樂福 NT$681 NT$ 9.46 / 100片 | [箱購]得意優質抽取式衛生紙100PCx24包x3袋(箱購依實際收貨為主，無法保證原封箱出貨)
+   - [reference] PChome 24h NT$699 NT$ 7.68 / 100抽 | 蒲公英 環保抽取式衛生紙(130抽x10包x7串/箱)
+
+■ 捲筒衛生紙（查詢：捲筒衛生紙）
+  來源：penguin=ok/4筆（相關），ecpro=ok/2筆（相關）
+  相關商品去重後 6 筆；24h：已確認 0、條件式 0、參考 4、待確認 2；48h 內 4、7 天內 4
+  可換算單位價 3/6；商家：PChome 24h、好市多 Costco
+  資料源更新時間範圍：2026-07-31T20:03:25.071Z ～ 2026-12-19T15:15:34.403Z
+   - [pending] PChome 24h NT$549 — | 小捲筒衛生紙(270節/60捲/箱)_購買前請先至下方確認配送區域
+   - [pending] PChome 24h NT$618 NT$ 3.81 / 100張 | 小捲筒衛生紙270張*6捲*10袋
+   - [reference] 好市多 Costco NT$579 NT$ 4.54 / 100張 | 科克蘭 捲筒衛生紙 425張 X 30捲
+   - [reference] 好市多 Costco NT$759 — | 五月花 大捲筒衛生紙 400公尺 X 12捲
+   - [reference] 好市多 Costco NT$999 NT$ 16.9 / 100張 | Charmin 超柔捲筒衛生紙 197張 X 30卷
+   - [reference] 好市多 Costco NT$16499 — | 科克蘭 捲筒衛生紙 425張 X 30捲 X 30入 ⟶ 換算總量不在合理範圍，請手動確認
+
+■ 廚房紙巾（查詢：廚房紙巾）
+  來源：penguin=ok/3筆（相關），ecpro=ok/7筆（相關）
+  相關商品去重後 10 筆；24h：已確認 0、條件式 0、參考 4、待確認 6；48h 內 4、7 天內 4
+  可換算單位價 7/10；商家：好市多 Costco、easygoo.com.tw、PChome 24h、momo 購物網、cleaner.tw
+  資料源更新時間範圍：2026-07-24T11:57:02.853Z ～ 2026-12-19T15:15:34.403Z
+   - [reference] 好市多 Costco NT$679 NT$ 35.36 / 100張 | 科克蘭 兩層隨意撕特級廚房紙巾 160張 X 12捲
+   - [reference] 好市多 Costco NT$999 NT$ 80.83 / 100張 | Bounty 兩層隨意撕特級廚房紙巾 103張 X 12卷
+   - [reference] 好市多 Costco NT$14999 NT$ 32.55 / 100張 | 科克蘭 兩層隨意撕特級廚房紙巾 160張 X 12捲 X 24入
+   - [pending] easygoo.com.tw NT$99 NT$ 247.5 / 100抽 | 克司博全能萬用巾32x60cm-40抽｜廚房紙巾加大萬用紙巾加厚廚房抹布不織布抹布 擦拭布 乾濕兩用【輕鬆購五金百貨】
+   - [pending] PChome 24h NT$219 — | 抽取式抹布 20*20cm (10條/包) 擦拭布 廚房清潔布 廚房紙巾
+   - [reference] momo 購物網 NT$339 (原價1299) — | 玖家 抽取式一次性懶人抹布 20條X3 廚房免洗抹布 清潔抹布 廚房紙巾 拋棄式抹布(乾濕兩用)
+   - [pending] momo 購物網 NT$359 (原價1299) NT$ 179.5 / 100抽 | 玖家 加厚一次性抹布 200抽/包 抽取式廚房紙巾 免洗懶人抹布 拋棄式抹布 擦手紙(吸油/吸水)
+   - [pending] cleaner.tw NT$569 NT$ 23.71 / 100抽 | 舒適抽取式廚房紙巾100抽X24入(箱購）
+   - [pending] PChome 24h NT$619 NT$ 21.49 / 100抽 | 抽取式廚房紙巾 一秒抽(120抽/3包/8串/箱)_購買前請先至下方確認配送區域
+   - [pending] cleaner.tw NT$699 — | 舒適廚房紙巾(捲筒式)箱購
+
+■ 濕紙巾（查詢：濕紙巾）
+  來源：penguin=ok/1筆（相關），ecpro=ok/9筆（相關）
+  相關商品去重後 10 筆；24h：已確認 1、條件式 0、參考 0、待確認 9；48h 內 1、7 天內 1
+  可換算單位價 8/10；商家：好市多 Costco、checkfunway.com.tw、easygoo.com.tw、trustpass.com.tw、momo 購物網、PChome 24h、allclean.doit.com.tw、rens.com.tw
+  資料源更新時間範圍：2026-07-24T12:00:12.011Z ～ 2026-12-19T15:15:34.403Z
+   - [confirmed] 好市多 Costco NT$519 (原價649) NT$ 96.11 / 100張 | 舒潔 淨99抗菌濕紙巾 15張 X 36入
+   - [pending] checkfunway.com.tw NT$20 NT$ 25 / 100抽 | 悅鑫 EDI超純水 SUPER水感濕紙巾 80抽 (有蓋)-粉
+   - [pending] checkfunway.com.tw NT$29 NT$ 22.66 / 100抽 | 悅鑫 EDI超純水 SUPER水感濕紙巾 128抽 (有蓋)-藍
+   - [pending] easygoo.com.tw NT$29 NT$ 36.25 / 100抽 | 小藍鯨純水手口柔濕巾80抽｜RO純水濕紙巾 嬰兒濕紙巾 手口濕巾 無酒精 無香精 柔濕巾 【輕鬆購五金百貨】
+   - [pending] trustpass.com.tw NT$39 (原價199) NT$ 195 / 100抽 | 【貝貝佳】植萃多效抗菌濕紙巾 | 高效環境清潔 20抽
+   - [pending] momo 購物網 NT$79 (原價299) NT$ 98.75 / 100抽 | 【Finetech 釩泰】廚房濕紙巾 加大加厚 80抽(APG去污因子、除油汙、拋棄式抹布)
+   - [pending] PChome 24h NT$85 NT$ 850 / 100抽 | 皮革保養濕紙巾10抽-1入(瞬間亮澤/皮件包包/皮衣/汽座)德國原裝
+   - [pending] allclean.doit.com.tw NT$99 — | ALL Clean酵素每日除油濕紙巾/
+   - [pending] trustpass.com.tw NT$99 (原價299) NT$ 123.75 / 100抽 | 【貝貝佳】溫和抗菌環境清潔首選 | 植萃清潔濕紙巾 80抽
+   - [pending] rens.com.tw NT$100 — | Shoes Wipes 鞋類濕紙巾
+
+■ 面紙（查詢：盒裝面紙）
+  來源：penguin=ok/1筆（相關），ecpro=ok/2筆（相關）
+  相關商品去重後 3 筆；24h：已確認 0、條件式 0、參考 1、待確認 2；48h 內 1、7 天內 1
+  可換算單位價 3/3；商家：好市多 Costco、momo 購物網、cleaner.tw
+  資料源更新時間範圍：2026-07-24T11:57:02.853Z ～ 2026-12-19T15:15:34.403Z
+   - [reference] 好市多 Costco NT$899 NT$ 11.24 / 100抽 | 五月花 盒裝面紙 80抽 X 100盒
+   - [pending] momo 購物網 NT$449 (原價570) NT$ 29.01 / 100抽 | 【TEMPO】Miffy 櫻花限量版3層盒裝面紙(86抽/18盒/箱)
+   - [pending] cleaner.tw NT$1160 NT$ 11.6 / 100抽 | 舒適盒裝面紙200抽/50盒入(箱購）
+
+■ 洗衣精（查詢：洗衣精）
+  來源：penguin=ok/20筆（相關），ecpro=ok/9筆（相關）
+  相關商品去重後 29 筆；24h：已確認 0、條件式 0、參考 15、待確認 14；48h 內 17、7 天內 21
+  可換算單位價 23/29；商家：家樂福、PChome 24h、cleaner.tw、ever.com.tw、momo 購物網、shop.morisaka.tw
+  資料源更新時間範圍：2026-07-24T11:57:02.853Z ～ 2026-12-19T15:15:34.403Z
+   - [reference] 家樂福 NT$57 NT$ 3.45 / 100g | 白帥帥超效能抗菌洗衣精補充包-1650g
+   - [reference] 家樂福 NT$57 NT$ 3.45 / 100g | 白帥帥抗菌洗衣精補充包-天然橘油-1650g
+   - [reference] 家樂福 NT$57 NT$ 3.45 / 100g | 白帥帥超淨亮抗菌洗衣精補充包-1650g
+   - [reference] PChome 24h NT$57 NT$ 3.45 / 100g | 白帥帥 抗菌洗衣精1650g(超淨亮/超效能/鮮彩艷色/茶樹/小蘇打/天然橘油 6款任選)
+   - [reference] 家樂福 NT$57 NT$ 3.45 / 100g | 白帥帥抗菌洗衣精補充包-鮮彩艷色-1650g
+   - [pending] PChome 24h NT$59 NT$ 2.95 / 100g | 妙管家 濃縮洗衣精 (抗菌) 補充包 2000g
+   - [pending] PChome 24h NT$59 NT$ 2.95 / 100g | 妙管家 Fair Price抗菌洗衣精(清新森林) 補充包2000g
+   - [pending] 家樂福 NT$59 NT$ 3.58 / 100g | 白帥帥速酵洗衣精補充包薔薇芬芳1650g
+   - [reference] 家樂福 NT$66 NT$ 4 / 100g | 白帥帥小蘇打抗菌洗衣精補充包-1650g
+   - [reference] 家樂福 NT$68 NT$ 3.4 / 100g | 妙管家有酵洗衣精補充包-抗菌2000g
+   - [reference] 家樂福 NT$68 NT$ 3.4 / 100g | 妙管家有酵洗衣精補充包-中性2000g
+   - [reference] 家樂福 NT$68 — | 妙管家有酵洗衣精補充包-制菌抗臭
+   - [reference] 家樂福 NT$68 — | 妙管家有酵洗衣精補充包-亮彩
+   - [reference] 家樂福 NT$69 NT$ 3.83 / 100g | 全效EX洗衣精防抗菌1800g補充包
+   - [reference] 家樂福 NT$69 NT$ 3.83 / 100g | 全效EX洗衣精室內晾曬1800g補充包
+   - [reference] 家樂福 NT$75 — | 一匙靈制菌超濃縮洗衣精補充包
+   - [pending] PChome 24h NT$75 NT$ 3.75 / 100g | 妙管家 濃縮洗衣精 ( 亮彩 )(小蒼蘭花香) 補充包 2000g
+   - [reference] 家樂福 NT$75 NT$ 4.17 / 100g | 一匙靈亮彩超濃縮洗衣精補充包-1.8Kg
+   - [pending] 家樂福 NT$75 NT$ 4.17 / 100g | 一匙靈淨柔超濃縮洗衣精補充包-1.8kg
+   - [reference] 家樂福 NT$78 NT$ 5.2 / 100g | 一匙靈Attack抗菌EX洗衣精補充-1.5Kg
+   - [pending] cleaner.tw NT$80 — | 薰衣草植物精油洗衣精
+   - [pending] cleaner.tw NT$85 — | 真柑淨 冷壓橘油+小蘇打酵素濃縮洗衣精(補充包)
+   - [pending] PChome 24h NT$87 NT$ 5.44 / 100g | 超濃縮洗衣精補充包_單入1.6kg(多款任選)
+   - [pending] ever.com.tw NT$99 NT$ 4.95 / 100ml | 小蒼蘭香氛洗衣精(2000ML)
+   - [pending] PChome 24h NT$99 NT$ 6.19 / 100g | 含熊寶貝馨香精華超濃縮洗衣精補充包_單入1.6KG(7款任選)
+   - [pending] momo 購物網 NT$99 (原價105) NT$ 19.8 / 100g | 【一匙靈】ATTACK抗菌EX 3倍濃縮科技潔淨洗衣精補充包 500g(自動投入洗衣機適用)
+   - [pending] shop.morisaka.tw NT$109 — | Ariel 洗衣精
+   - [pending] PChome 24h NT$109 NT$ 19.46 / 100g | New Beads植萃香氛洗衣精補充包560g
+   - [pending] momo 購物網 NT$109 (原價289) NT$ 19.46 / 100g | 【Beads 花王】New Beads 植萃香氛洗衣精補充包560g(平輸品)
+
+■ 洗衣膠囊（查詢：洗衣膠囊）
+  來源：penguin=ok/7筆（相關），ecpro=ok/10筆（相關）
+  相關商品去重後 13 筆；24h：已確認 0、條件式 0、參考 6、待確認 7；48h 內 6、7 天內 7
+  可換算單位價 9/13；商家：好市多 Costco、家樂福、lavoir.tw、PChome 24h、celinda.com.tw、i-life.com.tw、momo 購物網、55go.com.tw
+  資料源更新時間範圍：2026-06-27T20:55:57.395Z ～ 2026-12-19T15:15:34.403Z
+   - [reference] 好市多 Costco NT$599 NT$ 4.28 / 顆 | 科克蘭 強效洗衣膠囊清新香 140顆
+   - [reference] 好市多 Costco NT$639 NT$ 6.66 / 顆 | 橘子工坊 天然制菌除臭酵素洗衣膠囊 48顆 X 2袋入
+   - [reference] 好市多 Costco NT$799 NT$ 6.66 / 顆 | ar FUM 五合一洗衣膠囊 120入
+   - [reference] 好市多 Costco NT$1059 NT$ 7.56 / 顆 | Ariel 4D 超強極淨洗衣膠囊 70顆 X 2袋入
+   - [reference] 好市多 Costco NT$1299 NT$ 8.33 / 顆 | 汰漬 洗衣膠囊 春天草地香 39顆 X 4袋入
+   - [reference] 好市多 Costco NT$2449 — | 寶瀅 全效能 4合1 洗衣膠囊 室內晾衣適用 64顆 X 4入 ⟶ 標題有多個不同規格（64顆、4入），無法確認
+   - [pending] 家樂福 NT$2490 NT$ 83 / 顆 | [箱購] ARIEL 洗衣膠囊30顆袋裝-抗菌去漬x 10Bag袋(箱購依實際收貨為主，無法保證原封箱出貨)
+   - [pending] lavoir.tw NT$22 (原價32) — | 【限購乙次】體驗組 - LAVOIR 純素室內晾衣洗衣膠囊 鳶尾花&芍藥 (2入) 包裝 ⟶ 換算總量不在合理範圍，請手動確認
+   - [pending] PChome 24h NT$209 NT$ 6.97 / 顆 | Teddy Clean系列植萃酵素洗衣膠囊 8種香味任選 5g30顆/包
+   - [pending] celinda.com.tw NT$269 — | Dalli-強效去污旋風洗衣膠囊-24球-補充包
+   - [pending] i-life.com.tw NT$269 — | Dalli-強效去污旋風洗衣膠囊-24球-補充包
+   - [pending] momo 購物網 NT$280 (原價321) NT$ 9.33 / 顆 | 【清淨海】Teddy Clean系列植萃酵素洗衣膠囊-30顆(香味任選)
+   - [pending] 55go.com.tw NT$535 NT$ 13.38 / 顆 | **預購** 韓國 SWEATIF 極效護纖  3合1運動香氛洗衣膠囊 （海洋麝香）40顆/袋
+
+■ 牙膏（查詢：牙膏）
+  來源：penguin=ok/20筆（相關），ecpro=ok/6筆（相關）
+  相關商品去重後 25 筆；24h：已確認 0、條件式 0、參考 6、待確認 19；48h 內 13、7 天內 20
+  可換算單位價 17/25；商家：PChome 24h、家樂福、waijie-shop.tw、yc-mart.com.tw、taishin-drug.com.tw
+  資料源更新時間範圍：2026-07-24T12:22:44.053Z ～ 2026-12-19T15:15:34.403Z
+   - [pending] PChome 24h NT$65 NT$ 59.09 / 100g | Smiling 百齡 護牙周到牙膏-清新全效(110g)
+   - [reference] PChome 24h NT$68 NT$ 45.33 / 100g | LION 日本獅王 勁倍白牙膏150g
+   - [pending] 家樂福 NT$72 — | 日本獅王固齒佳牙膏
+   - [pending] PChome 24h NT$85 NT$ 54.49 / 100g | 德恩奈 超氟牙膏156g
+   - [pending] PChome 24h NT$85 NT$ 54.49 / 100g | 德恩奈 超氟牙膏156g
+   - [pending] 家樂福 NT$88 NT$ 67.69 / 100g | 白人蜂膠牙膏130g
+   - [reference] PChome 24h NT$99 NT$ 90 / 100g | Crest 極致鑽白牙膏110g(鑽亮炫白/ 鑽感薄荷 /亮白防蛀)
+   - [reference] PChome 24h NT$99 NT$ 90 / 100g | Smiling 百齡 護牙周到牙膏 超級護齦W-琺瑯質修護配方 110g
+   - [reference] 家樂福 NT$100 — | 白人牙膏特特號
+   - [pending] PChome 24h NT$102 NT$ 78.46 / 100g | LION 日本獅王 固齒佳牙膏130g
+   - [pending] 家樂福 NT$108 — | 台鹽喜馬拉雅玫瑰鹽植萃牙膏
+   - [pending] 家樂福 NT$109 — | 白人牙膏特大號
+   - [pending] PChome 24h NT$115 NT$ 115 / 100g | DARLIE 好來 全亮白星耀紫光校色牙膏100g
+   - [pending] 家樂福 NT$118 NT$ 90.77 / 100g | 日本獅王 固齒佳酵素淨護牙膏(清涼薄荷) 130g
+   - [pending] 家樂福 NT$118 — | 白人牙膏全效強護法瑯質
+   - [pending] PChome 24h NT$119 NT$ 91.54 / 100g | LION 日本獅王 日本獅王LION 固齒佳酵素牙膏130g(6款任選)
+   - [pending] 家樂福 NT$119 — | 刷樂雙防護深層潔淨牙膏
+   - [reference] PChome 24h NT$120 NT$ 42.86 / 100g | DARLIE 好來 全亮白清新薄荷牙膏140gx2
+   - [pending] PChome 24h NT$120 NT$ 42.86 / 100g | DARLIE 好來 全亮白青檸薄荷牙膏140g*2
+   - [reference] 家樂福 NT$124 — | 好來全亮白星耀紫光校色牙膏
+   - [pending] waijie-shop.tw NT$39 (原價139) NT$ 27.86 / 100g | 驚爆價  LG 倍麗兒 木醣醇亮白牙膏 140公克
+   - [pending] waijie-shop.tw NT$49 (原價190) NT$ 65.33 / 100ml | 法國Ohlala進口牙膏法式Kiss牙膏 75ml 薄荷覆盆子 / 薄荷紫羅蘭 / 美白薄荷 / 清新薄荷
+   - [pending] yc-mart.com.tw NT$79 (原價99) — | 日本製【花王Kao】兒童牙膏（草莓/哈密瓜/葡萄）
+   - [pending] taishin-drug.com.tw NT$85 NT$ 65.38 / 100g | NONIO終結口氣牙膏 冰炫薄荷 /ノニオ ハミガキ クリアハーブミント ( 130g )
+   - [pending] taishin-drug.com.tw NT$85 NT$ 65.38 / 100g | NONIO終結口氣牙膏 澄橘薄荷/ノニオ ハミガキ スプラッシュシトラスミント ( 130g )
+
+■ 沐浴乳（查詢：沐浴乳）
+  來源：penguin=ok/2筆（相關），ecpro=ok/8筆（相關）
+  相關商品去重後 10 筆；24h：已確認 0、條件式 0、參考 2、待確認 8；48h 內 2、7 天內 6
+  可換算單位價 10/10；商家：好市多 Costco、waijie-shop.tw、mmsoap.com.tw、PChome 24h
+  資料源更新時間範圍：2026-07-24T12:27:56.812Z ～ 2026-12-19T15:15:34.403Z
+   - [reference] 好市多 Costco NT$489 NT$ 32.6 / 100ml | AQI雅葵 綿羊油沐浴乳 1500毫升
+   - [reference] 好市多 Costco NT$599 NT$ 74.88 / 100ml | 舒特膚 寶寶溫和洗髮沐浴乳 400毫升 X 2入
+   - [pending] waijie-shop.tw NT$45 (原價120) NT$ 112.5 / 100ml | 貝恩藍色地中海洗髮沐浴乳 (40ml)/貝恩粉紅夢幻洗潤髮沐浴乳 (40ml)
+   - [pending] mmsoap.com.tw NT$99 NT$ 16.5 / 100ml | 美琪抗菌沐浴乳補充包(小葉薔薇) 600ml
+   - [pending] PChome 24h NT$125 NT$ 27.78 / 100ml | Zero無添加沐浴乳(補充包)450ml
+   - [pending] PChome 24h NT$129 NT$ 19.85 / 100g | 沐浴乳補充包 650g (甘橙花梨木/雪松白麝香/玫瑰風信子/白茶/牡丹小蒼蘭)
+   - [pending] PChome 24h NT$129 NT$ 25.8 / 100ml | 植物物語植系沐浴乳 500ml
+   - [pending] PChome 24h NT$139 NT$ 20.44 / 100ml | 抗菌沐浴乳680mlx1 (任選)
+   - [pending] PChome 24h NT$139 NT$ 15.44 / 100g | 香水沐浴乳《繽紛馬卡龍》900g
+   - [pending] PChome 24h NT$139 NT$ 19.86 / 100g | RELAX紓壓香氛沐浴乳700g(恬適柑橘/靜謐森林)
+
+■ 洗髮精（查詢：洗髮精）
+  來源：penguin=ok/20筆（相關），ecpro=ok/8筆（相關）
+  相關商品去重後 27 筆；24h：已確認 0、條件式 0、參考 13、待確認 14；48h 內 15、7 天內 20
+  可換算單位價 22/27；商家：PChome 24h、家樂福、forbeaut.tw、waijie-shop.tw、momo 購物網、baan.com.tw
+  資料源更新時間範圍：2026-07-24T12:01:29.569Z ～ 2026-12-19T15:15:34.403Z
+   - [reference] PChome 24h NT$59 NT$ 10.73 / 100ml | KAO 花王 洗髮精 補充包550ml (清新沁涼/溫和柔潤)
+   - [reference] PChome 24h NT$78 NT$ 13.45 / 100g | 566 香氛洗髮精/潤髮乳補充包580g(白麝香/小蒼蘭/玫瑰/小蒼蘭(潤髮) 4款任選)
+   - [pending] PChome 24h NT$99 NT$ 18 / 100ml | KAO 花王 植萃弱酸洗髮精涼感控油型補充包550ML
+   - [pending] PChome 24h NT$99 NT$ 12.38 / 100ml | 脫普 強健髮根洗髮精-800ml
+   - [pending] PChome 24h NT$99 NT$ 12.38 / 100ml | 脫普 輕盈保濕洗髮精-玫瑰800ml
+   - [pending] PChome 24h NT$99 NT$ 12.38 / 100ml | 脫普 清涼潔淨洗髮精-薄荷 800ml
+   - [reference] 家樂福 NT$108 NT$ 14.4 / 100ml | 花王洗髮精清新沁涼型750ml
+   - [reference] 家樂福 NT$108 — | 花王洗髮精舒緩保濕型
+   - [reference] 家樂福 NT$108 NT$ 14.4 / 100ml | 花王洗髮精溫和柔潤型750ml
+   - [reference] PChome 24h NT$109 NT$ 14.53 / 100ml | KAO 花王 洗髮精 750ml (清新沁涼/清新順滑/兒童專用/溫和柔潤/深層柔潤)
+   - [reference] 家樂福 NT$109 NT$ 13.63 / 100g | 566抗屑抗菌香氛洗髮精-小蒼蘭800g
+   - [pending] 家樂福 NT$109 NT$ 13.63 / 100g | 566潤澤抗菌香氛洗髮精-白麝香800g
+   - [reference] PChome 24h NT$119 NT$ 10.82 / 100g | 花香5 原效洗髮乳/洗髮精1100g  無矽磷添加
+   - [reference] PChome 24h NT$122 NT$ 15.25 / 100g | 566 香氛洗髮精800g (小蒼蘭抗屑/白麝香潤澤/玫瑰養髮/金朵茉莉保濕 4款任選)
+   - [pending] 家樂福 NT$139 — | 雪芙蘭養護洗髮精-生薑強韌
+   - [reference] 家樂福 NT$139 — | 雪芙蘭養護洗髮精-金萱控油
+   - [reference] PChome 24h NT$139 NT$ 27.8 / 100g | 水平衡 RELAX紓壓香氛洗髮精500g
+   - [pending] 家樂福 NT$139 — | 台鹽植淨感健髮強韌洗髮精
+   - [reference] PChome 24h NT$149 NT$ 19.87 / 100ml | KAO 花王 植萃弱酸洗髮精滋養健髮型 750ml
+   - [reference] PChome 24h NT$149 NT$ 19.87 / 100ml | KAO 花王 植萃弱酸洗髮精涼感控油型-沁涼薄荷750ml
+   - [pending] forbeaut.tw NT$17.8 (原價21.3) — | Hyper 頭皮深層淨化洗髮精 480m
+   - [pending] forbeaut.tw NT$22 NT$ 4.58 / 100ml | Hyper 頭皮深層淨化洗髮精 480ml
+   - [pending] waijie-shop.tw NT$55 (原價199) NT$ 27.5 / 100ml | 伊絲婷 永恆珍愛奢華香水洗髮精200ml(2027.05)
+   - [pending] momo 購物網 NT$59 (原價75) NT$ 10.73 / 100ml | 【Kao 花王】暢銷洗髮精補充包550ml(溫和柔潤/清新沁涼)
+   - [pending] momo 購物網 NT$83 (原價250) NT$ 33.2 / 100ml | 【Amida 蜜拉】專業頭皮護理洗髮精250ml(平衡/控油/蓬鬆)
+   - [pending] baan.com.tw NT$89 NT$ 296.67 / 100ml | 貝恩嬰兒洗髮精 (30ml)
+   - [pending] momo 購物網 NT$109 (原價130) NT$ 14.53 / 100ml | 【Kao 花王】暢銷洗髮精/潤髮乳750ml(多款任選)
+
+■ 牙刷（查詢：牙刷）
+  來源：penguin=ok/2筆（相關），ecpro=ok/8筆（相關）
+  相關商品去重後 10 筆；24h：已確認 0、條件式 0、參考 1、待確認 9；48h 內 2、7 天內 2
+  可換算單位價 2/10；商家：PChome 24h、好市多 Costco、tiander.com.tw、easygoo.com.tw、yadran.com.tw、picnniq.com.tw、piyopiyo.yangsheep.com.tw
+  資料源更新時間範圍：2026-07-24T12:11:55.909Z ～ 2026-12-19T15:15:34.403Z
+   - [pending] PChome 24h NT$130 — | 白人 雙氟+雙鈣牙膏255gx2(送牙刷X1)
+   - [reference] 好市多 Costco NT$395 NT$ 65.83 / 支 | 刷樂 兒童濃密防蛀牙刷 6入
+   - [pending] tiander.com.tw NT$35 (原價49) — | 獅王晨醫生彈力Clear牙刷
+   - [pending] easygoo.com.tw NT$35 NT$ 35 / 支 | 舒酸定深層抗敏纖柔毛牙刷1入｜軟毛牙刷 敏感性牙齒專用 深層潔淨 細軟刷毛 護齦牙刷 成人牙刷【輕鬆購五金百貨】
+   - [pending] yadran.com.tw NT$45 — | YDA-16幼童軟毛牙刷
+   - [pending] yadran.com.tw NT$45 — | YDA-15幼兒軟毛牙刷
+   - [pending] picnniq.com.tw NT$50 — | 天然竹製環保牙刷 - 抑菌竹炭刷毛
+   - [pending] piyopiyo.yangsheep.com.tw NT$50 — | 幼童用牙刷18-36M
+   - [pending] piyopiyo.yangsheep.com.tw NT$50 — | 乳牙用牙刷6-18M
+   - [pending] yadran.com.tw NT$50 — | YDA-25晶好喜軟毛牙刷
+
+■ 洗手乳（查詢：洗手乳）
+  來源：penguin=ok/2筆（相關），ecpro=ok/7筆（相關）
+  相關商品去重後 9 筆；24h：已確認 0、條件式 0、參考 0、待確認 9；48h 內 1、7 天內 2
+  可換算單位價 5/9；商家：好市多 Costco、cleaner.tw、dalnarashop.com.tw、waijie-shop.tw、doctorskin.com.tw、hushop.com.tw、i-nature.com.tw
+  資料源更新時間範圍：2026-06-27T10:05:57.495Z ～ 2026-12-18T03:15:34.460Z
+   - [pending] 好市多 Costco NT$285 NT$ 7.5 / 100ml | 花仙子 茶樹檸檬抗菌洗手乳 3.8公升
+   - [pending] 好市多 Costco NT$359 NT$ 11.97 / 100ml | 棕欖 青檸抗菌洗手乳 1公升 X 3入
+   - [pending] cleaner.tw NT$80 — | 冷壓橘油抗菌洗手乳
+   - [pending] dalnarashop.com.tw NT$89 NT$ 44.5 / 100ml | 【FIT YOUR SKIN】香水洗手乳 200ml
+   - [pending] waijie-shop.tw NT$95 (原價199) NT$ 19 / 100ml | 最低價&#8212;S.D.R.奢華白珍珠洗手乳500ml
+   - [pending] waijie-shop.tw NT$95 (原價199) NT$ 19 / 100ml | 最低價&#8211;S.D.R.奢華尊爵黑珍珠洗手乳500ml
+   - [pending] doctorskin.com.tw NT$99 (原價149) — | 護膚洗手乳
+   - [pending] hushop.com.tw NT$150 — | SNOWMAN 草本抗菌洗手乳
+   - [pending] i-nature.com.tw NT$169 (原價219) — | 洗手乳 清泉
+
+■ 洗碗精（查詢：洗碗精）
+  來源：penguin=empty/0筆（相關），ecpro=ok/9筆（相關）
+  相關商品去重後 9 筆；24h：已確認 0、條件式 0、參考 0、待確認 9；48h 內 0、7 天內 0
+  可換算單位價 7/9；商家：yc-mart.com.tw、shop.morisaka.tw、easygoo.com.tw、ever.com.tw、PChome 24h
+  資料源更新時間範圍：2026-07-24T12:00:57.452Z ～ 2026-08-12T20:00:10.806Z
+   - [pending] yc-mart.com.tw NT$69 (原價99) NT$ 28.75 / 100ml | 日本製【花王】Cucute高濃縮洗碗精240ml（檸檬香/葡萄柚/綠茶香/馬鞭草＆柑橘/野花&#038;草本）
+   - [pending] shop.morisaka.tw NT$75 (原價99) — | 花王 珂珂透 洗碗精
+   - [pending] easygoo.com.tw NT$75 — | 白蘭洗碗精補充包800g／按壓瓶1000g／家庭號2800g｜鮮柚 檸檬 去油洗碗精 廚房清潔 洗潔精【輕鬆購五金百貨】 ⟶ 標題有多個不同規格（800g、1000g、2800g），無法確認
+   - [pending] ever.com.tw NT$80 NT$ 2.29 / 100ml | 妙用洗碗精3.5L
+   - [pending] PChome 24h NT$88 NT$ 36.67 / 100ml | 日本   珂珂透 除菌高效洗碗精 240ml
+   - [pending] PChome 24h NT$120 NT$ 32.43 / 100ml | 日本Kao超濃縮洗碗精補充瓶370ml(白瓶/微香)
+   - [pending] PChome 24h NT$120 NT$ 32.43 / 100ml | 日本Kao超濃縮洗碗精補充瓶370ml(粉瓶/粉紅葡萄柚)
+   - [pending] PChome 24h NT$120 NT$ 32.43 / 100ml | 日本Kao超濃縮洗碗精補充瓶370ml(綠瓶/青葡萄香)
+   - [pending] PChome 24h NT$120 NT$ 32.43 / 100ml | 日本Kao花王株式會社濃縮洗碗精補充瓶370ml
+
+■ 垃圾袋（查詢：垃圾袋）
+  來源：penguin=empty/0筆（相關），ecpro=ok/8筆（相關）
+  相關商品去重後 8 筆；24h：已確認 0、條件式 0、參考 0、待確認 8；48h 內 0、7 天內 0
+  可換算單位價 0/8；商家：lovecats.tw、wakapet.com.tw、momo 購物網、PChome 24h
+  資料源更新時間範圍：2026-06-29T09:26:01.685Z ～ 2026-12-04T20:01:01.328Z
+   - [pending] lovecats.tw NT$65 — | PETKIT 小佩 貓砂機專用垃圾袋
+   - [pending] lovecats.tw NT$65 (原價150) — | PETKIT 小佩 貓砂機專用垃圾袋
+   - [pending] lovecats.tw NT$79 — | 拓牛垃圾袋
+   - [pending] lovecats.tw NT$79 (原價190) — | 拓牛垃圾袋
+   - [pending] wakapet.com.tw NT$159 — | 鏟不停 CatPalace 全自動貓砂盆配件-垃圾袋15入
+   - [pending] momo 購物網 NT$179 (原價258) — | 【妙潔】抽繩垃圾袋-2入組(M/45cm*50cm)
+   - [pending] PChome 24h NT$398 — | 【超值2入組共80抽】  拉繩單抽環保集紙防塵垃圾袋 B-060 (大)
+   - [pending] momo 購物網 NT$399 (原價499) — | 共5捲 (1捲30入) 小捲垃圾袋 小型垃圾袋 迷你垃圾袋 垃圾袋 小垃圾袋 撿便袋(RS1413)
+
+■ 清潔劑（查詢：浴室清潔劑）
+  來源：penguin=empty/0筆（相關），ecpro=ok/10筆（相關）
+  相關商品去重後 10 筆；24h：已確認 0、條件式 0、參考 0、待確認 10；48h 內 0、7 天內 2
+  可換算單位價 10/10；商家：kaosmile.com.tw、PChome 24h、momo 購物網
+  資料源更新時間範圍：2026-07-24T13:15:11.807Z ～ 2026-12-12T20:21:33.089Z
+   - [pending] kaosmile.com.tw NT$39 NT$ 7.8 / 100ml | 【OUTLET】魔術靈浴室清潔劑玫瑰香噴槍瓶500ml
+   - [pending] PChome 24h NT$49 NT$ 9.8 / 100ml | 浴室清潔劑 舒適檸檬 更替瓶 500ml
+   - [pending] PChome 24h NT$49 NT$ 9.8 / 100ml | 浴室清潔劑 清新草本 經濟瓶 500ml
+   - [pending] PChome 24h NT$49 NT$ 9.8 / 100ml | 浴室清潔劑 舒適檸檬 經濟瓶 500ml
+   - [pending] PChome 24h NT$49 NT$ 9.8 / 100ml | 浴室清潔劑 優雅玫瑰 經濟瓶500ml
+   - [pending] momo 購物網 NT$55 (原價60) NT$ 11 / 100ml | 【魔術靈】浴室清潔劑更替瓶/經濟瓶_500ml(舒適檸檬/優雅玫瑰)
+   - [pending] PChome 24h NT$65 NT$ 10 / 100ml | 浴室清潔劑 (清新檸檬) 650ml
+   - [pending] PChome 24h NT$69 NT$ 13.8 / 100ml | 浴室清潔劑 舒適檸檬 噴槍瓶500ml
+   - [pending] PChome 24h NT$69 NT$ 13.8 / 100ml | 浴室清潔劑 清新草本 噴槍瓶 500ml
+   - [pending] PChome 24h NT$69 NT$ 13.8 / 100ml | 浴室清潔劑 優雅玫瑰 噴槍瓶500ml
