@@ -13,7 +13,9 @@ export const sources = [
   {id:'books',name:'博客來',short:'博客來',color:'#258c73',group:'綜合購物',url:(q:string)=>'https://search.books.com.tw/search/query/key/'+encodeURIComponent(q)+'/cat/all'},
   {id:'official',name:'品牌官方網站',short:'官網',color:'#65748b',group:'其他',url:(q:string)=>'https://www.google.com/search?q='+encodeURIComponent(q+' 官方商城 台灣')},
 ];
-export type Offer={id:string;source:string;title:string;price:number;url:string;image?:string;checkedAt:string;updatedAt?:string;provider?:IndexId;storeName?:string;listPrice?:number};
+export type Offer={id:string;source:string;title:string;price:number;url:string;image?:string;checkedAt:string;updatedAt?:string;provider?:IndexId;storeName?:string;listPrice?:number;
+ /** V3：資料源若有提供促銷文字／活動期間才填入；沒有就留空，不推測。 */
+ promoText?:string;promoStart?:string;promoEnd?:string};
 export type Result={source:string;status:'ok'|'empty'|'unavailable';offers:Offer[];message:string;checkedAt:string};
 
 export type IndexId='ecpro'|'penguin';

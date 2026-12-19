@@ -1,4 +1,35 @@
-# vinext-starter
+# 卷卷比價｜購物搜尋站（V3：每日日用品好價）
+
+> 交接與續作紀錄請見 [`docs/AI_HANDOFF.md`](docs/AI_HANDOFF.md)。
+
+## 快速開始（可攜版）
+
+```sh
+npm run install:ci      # 依 package-lock 安裝（Node >= 22.13）
+npm run dev             # http://127.0.0.1:5173
+npm run typecheck       # TypeScript 檢查
+npm test                # 單元測試（規格解析、優惠分級、資料層、V2 正規化）
+npm run build           # 正式建置（dist/）
+NODE_USE_ENV_PROXY=1 npx tsx scripts/check-daily-live.ts            # 用真實 API 檢查五大品項
+NODE_USE_ENV_PROXY=1 npx tsx scripts/check-daily-live.ts dish-soap   # 指定品項 id
+```
+
+（`NODE_USE_ENV_PROXY=1` 只在需要經過 HTTP 代理的環境使用。）
+
+## V3 功能重點
+
+- 首頁「今日日用品好價」：分類（全部／衛生清潔／洗衣清潔／個人清潔／廚房居家）、品項、時效（24h／48h／7 天）、平台、排序（優惠優先、價格、每單位價、最新、平台）、重新整理。
+- 分級：已確認優惠／條件式優惠／近期參考價／待確認（預設收合）。沒有原價或促銷證據就不標折扣。
+- 單位價：每 100 抽／100 張／100 ml／100 g／每顆／每支；只在同品項、同單位、同層數／包裝內排名；不能確認入數就不排名。
+- 品項與關鍵字設定：`lib/daily-catalog.ts`。
+
+## 部署
+
+本專案仍是 Vinext + Vite + Cloudflare Worker（未新增 D1／R2、排程或付費服務）。V3 尚未部署；更新現有私站前請先確認部署位置與權限。
+
+---
+
+# vinext-starter（原 Starter 說明）
 
 A clean full-stack starter running on [vinext](https://github.com/cloudflare/vinext), with optional Cloudflare D1 and Drizzle support.
 
