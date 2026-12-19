@@ -20,7 +20,7 @@ function promoFields(row:Record<string,unknown>){
 }
 export function normalizeIndex(data:unknown,id:IndexId,checkedAt=new Date().toISOString()):Result{
  if(!data||typeof data!=='object')throw new Error('非預期資料格式');
- const root=data as Record<string,unknown>,rows=id==='ecpro'?root.offers:root.results;
+ const root=data as Record<string,unknown>,rows=id==='ecpro'?(Array.isArray(root.candidates)?root.candidates:root.offers):root.results;
  if(!Array.isArray(rows))throw new Error('無商品資料陣列');
  const offers:Offer[]=[];
  for(const raw of rows.slice(0,80)){
@@ -39,9 +39,10 @@ export function normalizeIndex(data:unknown,id:IndexId,checkedAt=new Date().toIS
 }
 export async function fetchIndex(id:IndexId,q:string,signal?:AbortSignal){
  const source=indexes.find(s=>s.id===id);if(!source)throw new Error('未知資料來源');
- const r=await fetch(source.endpoint+'?'+new URLSearchParams({q}),{cache:'no-store',headers:{Accept:'application/json'},signal:signal||AbortSignal.timeout(9000)});
- if(!r.ok)throw new Error('來源 HTTP '+r.status);
- return normalizeIndex(await r.json(),id);
+ const get=async(params:Record<string,string>)=>{const r=await fetch(source.endpoint+'?'+new URLSearchParams(params),{cache:'no-store',headers:{Accept:'application/json'},signal:signal||AbortSignal.timeout(9000)});if(!r.ok)throw new Error('來源 HTTP '+r.status);return normalizeIndex(await r.json(),id)};
+ // ECPRO：compare 模式回傳約 20 筆跨通路候選（一般查詢約 10 筆）；失敗或空結果時改用一般查詢。
+ if(id==='ecpro'){try{const r=await get({compare:q});if(r.offers.length)return r}catch{/* fallback */}}
+ return get({q});
 }
 export function freshness(o:Offer,at=Date.now()){
  const stamp=o.provider?o.updatedAt:o.checkedAt;

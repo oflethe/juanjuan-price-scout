@@ -96,6 +96,9 @@
 - `lib/barcode.ts` + `app/search-tools.tsx`：「拍條碼找」開相機拍照，用瀏覽器 BarcodeDetector 或 ZXing（`@zxing/browser`，按下才載入）解碼，驗證 EAN/UPC 檢查碼，再查 Open Food Facts／Open Beauty Facts／Open Products Facts（免費、CORS 開放）取得品名後自動搜尋。
   - **限制（2026-12-20 實測）**：這些資料庫的台灣商品很少（Beauty 約 20 筆、Products 約 4 筆），查不到時會提供「用 Google 查這個條碼」。實測 4710114871279 → 「Kleenex Teddy soft」，但比價資料源只有 3 筆舊報價。
 - 「以圖搜圖」：連到 Google 智慧鏡頭（免費），找到品名後回來搜尋。站內圖片辨識需付費視覺 API，未經使用者同意不啟用。
+- 搜尋結果上方「到各站看即時價格」（`app/store-jump.tsx`）：13 站一鍵帶關鍵字開搜尋頁（手機通常直接開 App）。
+- ECPRO 改用 `?compare=` 取得約 20 筆候選（原 `?q=` 約 10 筆），失敗時退回 `?q=`。
+- 2026-12-20 實測：PChome 公開搜尋 API v4.3 回 403、v3.3 回 404，也沒有 CORS 標頭，所以「商家直接查詢」在 Worker 版大概也失效；靜態版（`globalThis.__JJ_STATIC__`）不呼叫 `/api/search`。不繞過封鎖。
 - 熱門連鎖比價 `/api/product/{id}` 有 `last_90_days`（min/max/avg），可用於「90 天低價」標示，尚未串接。
 
 ## 後續建議（依優先序）

@@ -13,5 +13,7 @@ assert.equal(freshness(p.offers[1],Date.parse(at)),'unknown');
 assert.equal(dedupeOffers([p.offers[0],{...p.offers[0],id:'prior',url:p.offers[0].url+'?utm_source=test',price:10,updatedAt:'2026-12-01T12:00:00Z'}])[0].price,99);
 assert.ok(offerRelevance('Apple AirPods 5','AirPods')>offerRelevance('AirPods Case','AirPods'));
 assert.equal(normalizeIndex({offers:[]},'ecpro',at).status,'empty');
+// ECPRO compare 模式：candidates 陣列
+assert.equal(normalizeIndex({candidates:[{id:'z',channel:'momo',title:'候選商品',price:50,url:'https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=2',updated_at:'2026-12-19T10:00:00Z'}],by_channel:{}},'ecpro',at).offers[0].source,'momo');
 assert.throws(()=>normalizeIndex({error:'not available'},'ecpro',at));
 console.log('Index normalization, price validation, freshness, deduplication and relevance checks passed.');

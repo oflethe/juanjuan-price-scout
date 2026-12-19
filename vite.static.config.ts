@@ -7,6 +7,8 @@ export default defineConfig({
   root: 'static',
   base: process.env.PAGES_BASE || '/juanjuan-price-scout/',
   plugins: [react()],
+  // 靜態版沒有 /api/*：頁面據此不呼叫商家直接查詢（避免 404 與誤導的「0 筆」）
+  define: { 'globalThis.__JJ_STATIC__': 'true' },
   resolve: { alias: { '@': root } },
   css: { postcss: { plugins: [] } },
   build: { outDir: '../dist-static', emptyOutDir: true },

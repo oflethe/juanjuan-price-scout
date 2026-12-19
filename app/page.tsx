@@ -6,7 +6,11 @@ import {Search,ShoppingBag,Sparkles,Clock,Plus,Trash2,ExternalLink,AlertCircle,P
 import DailyDeals from './daily-deals';
 import CheapestView from './cheapest-view';
 import SearchTools from './search-tools';
+import StoreJump from './store-jump';
 type Entry={id:string;query:string;source:string;title:string;price:string;shipping:string;discount:string;qty:string;url:string;quoteDate?:string;needsConfirmation?:boolean;unitInfo?:string};
+declare global{var __JJ_STATIC__:boolean|undefined}
+/** GitHub Pages 靜態版：沒有伺服器 API。 */
+const STATIC_SITE=globalThis.__JJ_STATIC__===true;
 const fmt=(n:number)=>new Intl.NumberFormat('zh-TW',{maximumFractionDigits:2}).format(n);
 const total=(e:Entry)=>{if(e.needsConfirmation)return null;const a=[e.price,e.shipping,e.discount];if(a.some(x=>x.trim()===''||!Number.isFinite(Number(x))||Number(x)<0))return null;return Math.max(0,+e.price + +e.shipping - +e.discount)};
 const categories=['全部','綜合購物','藥妝美妝','生活用品','其他'];
@@ -22,7 +26,7 @@ export default function Home(){
  const activeRequest=useRef(0),searchRef=useRef<HTMLInputElement>(null);
  function search(s=input){const q=s.trim().slice(0,120);if(!q){searchRef.current?.focus();return}
  setInput(q);setQuery(q);setShowOld(false);setExclude('');setLowPrice('');setHighPrice('');setView('search');setFilter('all');setSort('relevance');setExpand(false);setCompareAll(false);setRecent(old=>[q,...old.filter(x=>x!==q)].slice(0,8));setResults({});
- const requestId=++activeRequest.current,auto=sources.filter(x=>x.auto);setLoading([...indexes.map(x=>x.id),...auto.map(x=>x.id)]);
+ const requestId=++activeRequest.current,auto=STATIC_SITE?[]:sources.filter(x=>x.auto);setLoading([...indexes.map(x=>x.id),...auto.map(x=>x.id)]);
  const apply=async(id:string,fn:()=>Promise<Result>)=>{
   try{const res=await fn();if(!res)throw Error();if(activeRequest.current===requestId)setResults(old=>({...old,[id]:res}));}
   catch{if(activeRequest.current===requestId)setResults(old=>({...old,[id]:{source:id,status:'unavailable',offers:[],message:'查詢未完成',checkedAt:new Date().toISOString()}}))}
@@ -55,9 +59,10 @@ export default function Home(){
  {!query&&<DailyDeals onAdd={(o,ctx)=>addEntry(o.source,o,ctx)}/>}
  {query&&<div className="back-deals"><button className="link-btn" onClick={showDeals}><BadgePercent size={15}/> 回到今日日用品好價</button></div>}
  {query&&<section className="result-head"><div><div className="subtle">搜尋結果</div><h2>「{query}」</h2><p aria-live="polite">{allOffers.length?'共 '+allOffers.length+' 筆報價 · 近 7 天 '+freshOffers.length+' 筆'+(loading.length?' · 持續查詢中':''):loading.length?'正在查詢商品報價…':'未取得可確認的自動價格'}</p></div><div className="result-actions"><button className="outline" onClick={()=>setSaved(old=>old.includes(query)?old.filter(x=>x!==query):[query,...old])}><Bookmark size={17} fill={saved.includes(query)?'currentColor':'none'}/>{saved.includes(query)?'已收藏':'收藏搜尋'}</button><button className="outline" onClick={()=>search(query)}><Clock size={17}/>重新查價</button></div></section>}
+ {query&&<StoreJump query={query}/>}
  {query&&<CheapestView offers={allOffers} query={query} loading={loading.length>0}/>}
  {query&&<section className="panel auto-panel" id="price-results"><div className="section-head"><div><h2><span className="mini-icon"><Tag size={19}/></span> 跨平台價格比較</h2><p>資料庫報價與商家公開價格。規格、入數與運費仍需確認。</p></div><div className="sorts"><select aria-label="篩選商家" value={filter} onChange={e=>{setFilter(e.target.value);setExpand(false)}}><option value="all">所有平台</option>{sources.filter(x=>storeCounts(x.id).length||x.auto).map(x=><option key={x.id} value={x.id}>{x.name} ({storeCounts(x.id).length})</option>)}</select><select aria-label="排序" value={sort} onChange={e=>setSort(e.target.value)}><option value="relevance">相關程度優先</option><option value="low">售價低到高</option><option value="high">售價高到低</option><option value="new">最新更新優先</option></select></div></div>
- <div className="auto-status">{indexes.map(s=><a key={s.id} href={s.url} target="_blank" rel="noopener noreferrer" className={'status '+(loading.includes(s.id)?'pending':results[s.id]?.status==='ok'?'good':'unavailable')}><i/>{s.name} · {loading.includes(s.id)?'查詢中':results[s.id]?.status==='ok'?results[s.id].offers.length+' 筆':results[s.id]?.status==='empty'?'無結果':'未取得'}</a>)}<span className="status"><i/>商家直接查詢 · {sources.filter(x=>x.auto).some(s=>loading.includes(s.id))?'查詢中':sources.filter(x=>x.auto).reduce((n,s)=>n+(results[s.id]?.offers.length||0),0)+' 筆'}</span></div>
+ <div className="auto-status">{indexes.map(s=><a key={s.id} href={s.url} target="_blank" rel="noopener noreferrer" className={'status '+(loading.includes(s.id)?'pending':results[s.id]?.status==='ok'?'good':'unavailable')}><i/>{s.name} · {loading.includes(s.id)?'查詢中':results[s.id]?.status==='ok'?results[s.id].offers.length+' 筆':results[s.id]?.status==='empty'?'無結果':'未取得'}</a>)}{!STATIC_SITE&&<span className="status"><i/>商家直接查詢 · {sources.filter(x=>x.auto).some(s=>loading.includes(s.id))?'查詢中':sources.filter(x=>x.auto).reduce((n,s)=>n+(results[s.id]?.offers.length||0),0)+' 筆'}</span>}</div>
  <div className="offer-filters"><label className="exclude-label">排除關鍵字<input aria-label="排除關鍵字" value={exclude} onChange={e=>{setExclude(e.target.value);setExpand(false)}} placeholder="例如 保護套 配件"/></label><label>最低標價<input aria-label="最低標價" type="number" min="0" value={lowPrice} placeholder="不限" onChange={e=>{setLowPrice(e.target.value);setExpand(false)}}/></label><label>最高標價<input aria-label="最高標價" type="number" min="0" value={highPrice} placeholder="不限" onChange={e=>{setHighPrice(e.target.value);setExpand(false)}}/></label></div>
  <div className="freshness-bar"><div><strong>{recentFiltered.length} 筆近 7 天報價</strong><span> · {older} 筆較舊或無資料日期</span></div>{older>0&&recentFiltered.length>0&&<label className="older-toggle"><input type="checkbox" checked={showOld} onChange={e=>{setShowOld(e.target.checked);setExpand(false)}}/> 顯示較舊報價</label>}</div>
  {!recentFiltered.length&&filters.length>0&&<div className="old-warning"><AlertCircle size={18}/> 目前此篩選僅有較舊或日期不明的報價，可能已經變價。點商品頁重新確認。</div>}
